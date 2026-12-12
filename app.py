@@ -1,4 +1,3 @@
-
 import os
 import streamlit as st
 from PIL import Image
@@ -41,7 +40,10 @@ if uploaded_file is not None:
 
     if st.button("Analyser l'affiche"):
 
-        api_key = os.getenv("GEMINI_API_KEY")
+        try:
+            api_key = st.secrets["GEMINI_API_KEY"]
+        except Exception:
+            api_key = os.getenv("GEMINI_API_KEY")
 
         if not api_key:
             st.error(
