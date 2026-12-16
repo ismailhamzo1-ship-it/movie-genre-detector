@@ -35,7 +35,7 @@ if uploaded_file is not None:
     st.image(
         image,
         caption="Affiche du film",
-        use_container_width=True
+        width="stretch"
     )
 
     if st.button("Analyser l'affiche"):
