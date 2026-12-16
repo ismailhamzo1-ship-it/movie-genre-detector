@@ -16,7 +16,7 @@ st.set_page_config(
     layout="centered"
 )
 
-st.title("🎬 Détecteur lalala de Genre Cinématographique")
+st.title("🎬 Détecteur de Genre Cinématographique")
 
 st.write(
     "Téléversez une affiche de film pour analyser "
